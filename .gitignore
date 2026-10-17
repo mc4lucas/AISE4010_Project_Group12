@@ -1,0 +1,56 @@
+# =================l
+# Python & Environments
+# =================
+venv/
+env/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# =================
+# Jupyter Notebooks
+# =================
+.ipynb_checkpoints/
+*-checkpoint.ipynb
+
+# =================
+# Operating System Files
+# =================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# =================
+# Datasets & Raw Files (Course Rule)
+# =================
+# Exclude raw data files (like PEMS08.npz, CSVs, zips, etc.)
+data/
+*.npz
+*.csv
+*.zip
+*.gz
+*.tar.gz
+*.parquet
+
+# =================
+# Model Checkpoints, Logs & Outputs
+# =================
+# Exclude large trained weights, tensorboard logs, or wandb runs unless required
+runs/
+wandb/
+mlflow/
+*.ckpt
+*.h5
+*.pt
+*.pth

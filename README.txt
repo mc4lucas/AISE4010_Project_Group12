@@ -37,4 +37,4 @@ Open AISE4010_Project_Group12.ipynb and run all cells top-to-bottom (Kernel -> R
 - Evaluation only (using saved *_final.pth checkpoints): < 5 minutes
 
 7. FINAL COMMIT
-Final Commit Hash: []
+Final Commit Hash: [501f75648a29e9d78f0f43e453e45d354a5f1bc7]
